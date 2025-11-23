@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Igreja Católica</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+    <section id="hero">
+    <div class="hero-content">
+        <h1>Igreja Católica</h1> 
+        <p>Fé, Tradição e História</p>
+        <a href="#sobre-mim" class="btn-saiba-mais">Saiba Mais</a>
+    </div>
+</section>
+<header>
+    <h1>Portal Católico</h1>
+    <nav>
+        <a href="#cards-container" data-categoria="santos">Santos</a>
+        <a href="#cards-container" data-categoria="cargos">Cargos</a>
+        <a href="#cards-container" data-categoria="Títulos Marianos">Títulos Marianos</a>
+        <a href="#cards-container" data-categoria="milagres">Milagres Eucarísticos</a>
+        <a href="#cards-container" data-categoria="orações">Orações</a>
+    </nav>
+    <nav>
+        <div>
+            <input type="text" id="campoBusca" placeholder="Digite sua busca aqui" aria-label="Busca" />
+            <button id="botaoBusca">Buscar</button>
+        </div>
+    </nav>
+</header>
+
+    <main>
+        <section id="sobre-mim" class="container">
+    <article id="card-introducao" class="card card-intro">
+                <h2>Sobre a Igreja Católica</h2>
+                <p>
+                    A Igreja Católica é a maior comunidade cristã do mundo e guarda uma tradição de mais de dois mil
+                    anos. Fundamentada na vida e nos ensinamentos de Jesus Cristo, ela se organiza sob a liderança do
+                    Papa e está presente em praticamente todos os países. Ao longo da história, a Igreja dedicou-se à
+                    evangelização, à caridade, à defesa da vida e ao cuidado com os mais necessitados.
+                </p>
+                <p>
+                    Além de sua missão espiritual, a Igreja Católica contribuiu significativamente para a cultura, a
+                    educação, a ciência e a arte, preservando um rico patrimônio de fé e conhecimento. Seus santos e
+                    santas são exemplos de amor, coragem e entrega, inspirando milhões de pessoas a viverem com
+                    esperança e compaixão.
+                </p>
+
+                <!-- Estrutura corrigida para a seção Dulia, Hiperdulia e Latria -->
+                <div class="section-dulia">
+                    <h3>Níveis de Veneração Católica (Dulia, Hiperdulia e Latria)</h3>
+                    <p>
+                        A Igreja Católica distingue claramente a adoração devida a Deus da veneração prestada aos
+                        Santos e à Virgem Maria.
+                    </p>
+                    <ul>
+                        <li>
+                            <strong>Latria:</strong> É o ato de adoração reservado somente a Deus (Pai, Filho e Espírito Santo)
+                            e à Santíssima Eucaristia. É o culto supremo de entrega total e reconhecimento da soberania divina.
+                        </li>
+                        <li>
+                            <strong>Hiperdulia:</strong> É a veneração especial dedicada à Virgem Maria. É um culto de
+                            honra superior à dulia, mas sempre inferior à latria, reconhecendo-a como a mais santa
+                            das criaturas e Mãe de Deus.
+                        </li>
+                        <li>
+                            <strong>Dulia:</strong> É o culto de veneração e honra prestado aos Santos e Anjos. É um
+                            reconhecimento da santidade de suas vidas e da sua intercessão junto a Deus, mas nunca uma
+                            adoração.
+                        </li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+
+        <section id="cards-container" class="card-container">
+            <!-- Cards dinâmicos serão injetados aqui pelo script.js -->
+        </section>
+    </main>
+
+    <footer class="container">
+        <ul>
+            <li>
+                <p>Realizado por Emily Ribeiro Lourenço</p>
+                <a href="https://github.com/EmilyRl08" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/emily-ribeiro-louren%C3%A7o-62a79634a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </li>
+        </ul>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

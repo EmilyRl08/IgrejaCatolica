@@ -1,0 +1,445 @@
+/* Reset e Estilos Globais */
+:root {
+    /* Paleta de Cores Refinada para a Igreja Católica */
+    /* Primária: Azul Marinho/Cinza Profundo - Autoridade, Seriedade */
+    --cor-primaria: #34495e; /* ALTERADO: Tom mais profundo que o anterior #2c3e50 */
+    /* Secundária: Ouro/Amarelo Suave - Divino, Riqueza Espiritual, Destaque */
+    --cor-secundaria: #c9a445; /* ALTERADO: Ouro antigo/Tom de mostarda suave */
+    /* Terciária: Vinho/Bordô Suave - Realeza, Paixão de Cristo */
+    --cor-terciaria: #7f3b43; /* NOVO: Para hover ou acentos importantes */
+    
+    --cor-texto: #34495e; /* Permanece */
+    --cor-branca: #ffffff; /* Permanece */
+    --cor-fundo-card: #ffffff; /* Permanece */
+    /* Sombra mais suave e ligeiramente mais escura */
+    --cor-sombra: rgba(0, 0, 0, 0.15); /* ALTERADO: Sombra mais densa */
+    /* Fontes: Google Fonts como 'Merriweather' (Serifa, Tradição) ou 'Lato' (Sem Serifa, Moderna/Limpa) */
+    --fonte-principal: 'Lato', 'Roboto', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* ALTERADO: Lato é clean e profissional */
+    --fonte-serifa: 'Merriweather', Georgia, serif; /* NOVO: Para títulos grandes, se quiser um toque de tradição */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    color: var(--cor-texto);
+    /* Fundo Off-White ou Cinza Muito Claro para elegância e menos "digital" que o azul claro */
+    background-color: #f7f9fc; /* ALTERADO: Fundo clean e sereno */
+    padding-top: 95px; 
+    line-height: 1.6; /* ALTERADO: Aumenta a legibilidade em todo o corpo */
+}
+
+/* Tipografia Refinada */
+h1, h2, h3 {
+    font-family: var(--fonte-serifa); /* Aplica serifa em títulos para toque tradicional */
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* Cabeçalho FIXO */
+header {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+    padding: 1.5rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* Sombra mais pronunciada para o elemento fixo */
+    box-shadow: 0 4px 12px var(--cor-sombra); /* ALTERADO */
+    
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+header h1 {
+    font-size: 2.2rem; /* ALTERADO: Levemente maior */
+    font-weight: 700;
+    letter-spacing: 0.8px; /* ALTERADO: Espaçamento mais sutil */
+    color: var(--cor-branca);
+}
+
+/* Navegação */
+nav {
+    display: flex;
+    gap: 2rem; /* ALTERADO: Espaçamento maior entre itens */
+}
+
+nav a {
+    color: var(--cor-branca);
+    text-decoration: none;
+    font-weight: 500; /* ALTERADO: Levemente mais fino para contraste com o hover */
+    padding: 0.5rem 1rem; /* ALTERADO: Padding maior */
+    transition: background-color 0.3s ease, color 0.3s ease;
+    border-radius: 4px;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    /* Hover com a cor Ouro */
+    background-color: var(--cor-terciaria); /* ALTERADO: Vinho para destaque */
+    color: var(--cor-branca); /* ALTERADO: Branca para melhor contraste no hover */
+    outline: none;
+}
+
+/* Título da categoria */
+.categoria-titulo {
+    grid-column: 1 / -1; 
+    margin-top: 30px; /* ALTERADO: Mais espaço */
+    margin-bottom: 15px; /* ALTERADO: Mais espaço */
+    font-size: 2rem; /* ALTERADO: Levemente maior */
+    color: var(--cor-terciaria); /* ALTERADO: Usando o tom de vinho */
+    /* Linha mais discreta e na cor primária */
+    border-bottom: 2px solid var(--cor-primaria); /* ALTERADO */
+    padding-bottom: 8px; /* ALTERADO: Mais padding */
+    letter-spacing: 0.5px;
+}
+
+/* Busca */
+header > nav > div { 
+    display: flex;
+    gap: 0.75rem; /* ALTERADO: Aumenta o gap */
+}
+
+header input[type="text"] {
+    padding: 0.7rem 1.2rem; /* ALTERADO: Aumenta o padding */
+    border: 1px solid #ccc; /* ALTERADO: Borda sutil */
+    border-radius: 4px; /* ALTERADO: Cantos ligeiramente menos arredondados (mais formal) */
+    font-size: 1rem;
+    width: 250px; /* ALTERADO: Levemente menor para balanço */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+header input[type="text"]:focus {
+    outline: none;
+    border-color: var(--cor-secundaria); /* ALTERADO: Foco com a cor Ouro */
+    box-shadow: 0 0 5px rgba(201, 164, 69, 0.5); /* ALTERADO: Sombra do foco com cor Ouro */
+}
+
+header button {
+    padding: 0.7rem 1.5rem; /* ALTERADO: Ajusta o padding para o novo tamanho do input */
+    border: none;
+    border-radius: 4px; /* ALTERADO: Menos arredondado */
+    background-color: var(--cor-secundaria); /* ALTERADO: Ouro */
+    color: var(--cor-primaria); /* ALTERADO: Texto primário no botão Ouro */
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+header button:hover,
+header button:focus-visible {
+    background-color: var(--cor-terciaria); /* ALTERADO: Hover Vinho */
+    color: var(--cor-branca); /* ALTERADO: Texto branco no hover Vinho */
+    outline: none;
+}
+
+/* Main Container */
+main {
+    flex-grow: 1;
+    padding: 2.5rem 5%; /* ALTERADO: Mais padding vertical */
+    max-width: 1100px; /* ALTERADO: Ligeiramente mais largo */
+    margin: 0 auto;
+}
+
+/* Container para os cards dinâmicos: adiciona layout de colunas */
+#cards-container {
+    display: grid;
+    /* Layout mais espaçoso */
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); /* ALTERADO: Min-width ligeiramente maior */
+    gap: 30px; /* ALTERADO: Mais espaço entre os cards */
+    margin-top: 25px; 
+}
+
+/* Cards */
+.card {
+    background-color: var(--cor-fundo-card);
+    padding: 2rem; /* ALTERADO: Mais padding interno */
+    border-radius: 6px; /* ALTERADO: Cantos mais suaves e discretos */
+    /* Sombra mais suave para efeito "flutuante" sutil */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); /* ALTERADO */
+    margin-bottom: 0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-left: 5px solid var(--cor-secundaria); /* NOVO: Linha de acento com a cor Ouro */
+}
+
+.card:hover,
+.card:focus-within {
+    transform: translateY(-8px); /* ALTERADO: Move-se um pouco mais */
+    /* Sombra do hover com um toque da cor Secundária (Ouro) */
+    box-shadow: 0 10px 25px rgba(201, 164, 69, 0.25); /* ALTERADO */
+}
+
+/* ESTILO PRINCIPALMENTE MODIFICADO: Card de Introdução (Sobre a Igreja Católica) */
+.card-intro {
+    grid-column: 1 / -1; 
+    margin-bottom: 30px; /* ALTERADO: Mais espaço */
+    border-left: none; /* Remove a borda lateral */
+    border-top: 5px solid var(--cor-secundaria); /* NOVO: Borda superior Ouro para destaque */
+    padding: 3rem; /* ALTERADO: Mais padding para o conteúdo principal */
+}
+
+/* Estilos internos para a explicação Dulia/Hiperdulia/Latria */
+.card-intro .section-dulia {
+    margin-top: 30px; /* ALTERADO */
+    padding-top: 20px; /* ALTERADO */
+    border-top: 1px solid #ddd; /* ALTERADO: Linha sólida e mais clara */
+}
+
+.card-intro .section-dulia h4 { /* Se tiver um h4 para o título da seção */
+    color: var(--cor-terciaria);
+    margin-bottom: 10px;
+    font-size: 1.25rem;
+}
+
+.card-intro .section-dulia ul {
+    list-style: none; /* ALTERADO: Remove o disc list padrão */
+    padding-left: 0;
+    margin-top: 15px;
+}
+
+.card-intro .section-dulia li {
+    margin-bottom: 10px;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.card-intro .section-dulia li::before { /* NOVO: Bullet point personalizado (Cruz ou Ponto Ouro) */
+    content: '†'; 
+    color: var(--cor-secundaria);
+    font-weight: 700;
+    position: absolute;
+    left: 0;
+}
+
+.card-intro .section-dulia strong {
+    color: var(--cor-terciaria); /* ALTERADO: Vinho para destaque */
+    font-weight: 600;
+}
+
+/* Imagem do card */
+.card-img {
+    width: 100%;
+    height: 250px; /* ALTERADO: Ligeiramente mais alta */
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 20px; /* ALTERADO: Mais margem */
+    /* Adiciona uma borda sutil ou sombra para emoldurar */
+    border: 1px solid #eee;
+}
+
+/* Título do card */
+.card h3 {
+    color: var(--cor-primaria);
+    font-weight: 700;
+    margin-bottom: 1rem; /* ALTERADO: Mais margem */
+    font-size: 1.75rem; /* ALTERADO: Ligeiramente maior */
+    letter-spacing: 0.2px; /* ALTERADO: Menos espaçamento de letras */
+}
+
+/* Texto do card */
+.card p {
+    line-height: 1.7; /* ALTERADO: Aumenta a altura da linha para melhor leitura */
+    font-size: 1.05rem; /* ALTERADO: Ligeiramente maior */
+    color: #596d81; /* ALTERADO: Um tom de cinza mais suave que o cor-texto */
+}
+
+/* Footer */
+footer {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+    text-align: center;
+    padding: 2rem 5%; /* ALTERADO: Mais padding */
+    margin-top: 40px; /* ALTERADO: Mais margem antes do footer */
+    font-size: 0.95rem;
+}
+
+footer a {
+    color: var(--cor-secundaria);
+    text-decoration: none;
+    margin: 0 0.8rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+footer a:hover,
+footer a:focus-visible {
+    color: var(--cor-branca);
+    outline: none;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    body {
+        /* Ajusta o padding superior para telas menores */
+        padding-top: 140px; 
+    }
+
+    /* Manter a seção de responsividade como está, ela já é bem estruturada */
+    header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    header > nav > div {
+        justify-content: center;
+        width: 100%;
+    }
+
+    header input[type="text"] {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    main {
+        padding: 2rem;
+        margin: 1rem auto;
+        max-width: 100%;
+    }
+    
+    #cards-container {
+        grid-template-columns: 1fr;
+        gap: 20px; /* Reduz o gap em mobile */
+    }
+}
+mark {
+    /* Mantém o destaque, mas usa um tom de ouro/amarelo mais suave para a marca */
+    background-color: #fcf1d0; /* ALTERADO: Ouro pálido suave */
+    color: var(--cor-texto); /* ALTERADO: Garante que o texto seja legível */
+    padding: 2px 4px;
+    border-radius: 3px;
+}
+/* ... (Seu CSS anterior) ... */
+
+/* Ajusta o body para que o padding-top não interfira com o #hero */
+body {
+    font-family: var(--fonte-principal);
+    color: var(--cor-texto);
+    background-color: #f7f9fc;
+    /* Remove ou zera o padding-top, pois o #hero vem primeiro */
+    padding-top: 0; 
+}
+
+/* Garante que o Header Fixe no Topo (Seção de Navegação) */
+header {
+    /* ... (Header fixo permanece inalterado) ... */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* Ajusta o Main para começar DEPOIS do #hero (e NÃO atrás do header) */
+main {
+    /* O padding superior do main deve compensar a altura do header fixo */
+    padding-top: 110px; /* Ajuste este valor (ex: 95px + margem) para não cobrir o conteúdo */
+    /* ... (restante do main) ... */
+    flex-grow: 1;
+    padding-left: 5%; 
+    padding-right: 5%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* --- NOVO: Estilos para o Hero Card de Tela Cheia --- */
+
+#hero {
+    /* Ocupa a tela inteira (viewport height) */
+    width: 100vw;
+    height: 100vh;
+    
+    /* Imagem de Fundo (substitua a URL pela sua imagem) */
+    background: url('caminho/para/sua/imagem-catolica.jpg') no-repeat center center; /* Substitua a URL */
+    background-size: cover;
+    
+    /* Centraliza o conteúdo (título e botão) */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+    /* Adiciona uma sobreposição escura (overlay) para melhorar a leitura do texto */
+    position: relative;
+    z-index: 1; /* Abaixo do header fixo, mas acima do conteúdo do body */
+}
+
+/* Efeito de Overlay Escuro */
+#hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Cor preta com 40% de opacidade */
+    background-color: rgba(0, 0, 0, 0.4); 
+    z-index: 2;
+}
+
+.hero-content {
+    /* Conteúdo fica acima do overlay */
+    z-index: 3;
+    color: var(--cor-branca);
+    /* Garante que o conteúdo ocupe uma largura razoável */
+    max-width: 80%;
+}
+
+#hero h1 {
+    font-family: var(--fonte-serifa);
+    font-size: 4rem; /* Título bem grande para o impacto */
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+}
+
+#hero p {
+    font-size: 1.5rem;
+    font-weight: 300;
+    margin-bottom: 2rem;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+/* Estilo do Botão "Saiba Mais" */
+.btn-saiba-mais {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    border: 2px solid var(--cor-branca);
+    border-radius: 4px;
+    background-color: transparent;
+    color: var(--cor-branca);
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-saiba-mais:hover {
+    background-color: var(--cor-secundaria); /* Ouro */
+    border-color: var(--cor-secundaria);
+    color: var(--cor-primaria); /* Texto escuro no fundo ouro */
+    box-shadow: 0 0 15px rgba(201, 164, 69, 0.5);
+}
+
+/* Media Query para reduzir o tamanho da fonte em telas menores */
+@media (max-width: 768px) {
+    #hero h1 {
+        font-size: 3rem;
+    }
+
+    #hero p {
+        font-size: 1.2rem;
+    }
+    
+    /* Garante que o header fixo não cubra o hero em mobile */
+    /* Você pode ajustar o margin-top do main para compensar a altura do header em mobile */
+    main {
+        padding-top: 140px; /* Adapte conforme a altura do seu header em mobile */
+    }
+}
